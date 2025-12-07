@@ -187,5 +187,3 @@ python batch_fracture.py --folder DATASET/002  # Processes all .nii files
 <div align="center">
 Built with ❤️ for medical imaging research | Questions? Open an issue!
 </div>
-
-[1](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/53980997/8b4379d2-fb14-4881-a254-b2a681414cac/paste.txt)
